@@ -1,2 +1,2 @@
 [Home](#)  
-[Complete a "Create a Trigger" ticket](#)
+[Complete a "Create a Trigger" ticket](https://github.com/MarchandMD/pomo-do-more/wiki/Complete-a-%22Create-a-Trigger%22-ticket)
